@@ -7,15 +7,25 @@ service vendor.fingerprint-default /vendor/bin/hw/android.hardware.biometrics.fi
 
 on post-fs-data
     mkdir /data/vendor/fingerprint/ 0771 system system
+    mkdir /data/vendor/goodix 0770 system system
+    mkdir /data/vendor/goodix/gf_data 0770 system system
     mkdir /mnt/vendor/persist/fingerprint 0771 system system
     mkdir /data/vendor/tran_fp 0777 system system
     mkdir /data/vendor/fpdump 0777 system system
+    restorecon_recursive /data/vendor/goodix
+    restorecon_recursive /data/vendor/tran_fp
+    restorecon_recursive /data/vendor/fpdump
     chmod 0660 /dev/goodix_fp
     chown system system /dev/goodix_fp
+    chmod 0660 /dev/tran_fp
+    chown system system /dev/tran_fp
 
 on boot
     chmod 0666 /sys/kernel/tran_display/lcm_hbm_state
     chown system system /sys/kernel/tran_display/lcm_hbm_state
+    restorecon /sys/kernel/tran_display/lcm_hbm_state
+    chmod 0666 /sys/devices/platform/mtk_leds/leds/lcd-backlight/brightness
+    chown system system /sys/devices/platform/mtk_leds/leds/lcd-backlight/brightness
     chmod 0666 /sys/devices/platform/hot-area/special_area
     chown system system /sys/devices/platform/hot-area/special_area
     chmod 0666 /proc/fingerprint_status

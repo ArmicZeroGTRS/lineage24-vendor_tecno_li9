@@ -1377,3 +1377,10 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/LI9/proprietary/vendor/lib64/vendor.mediatek.hardware.mbrain-V6-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.mediatek.hardware.mbrain-V6-ndk.so \
     vendor/tecno/LI9/proprietary/vendor/libnfc-nxp_RF.conf:$(TARGET_COPY_OUT_VENDOR)/libnfc-nxp_RF.conf \
     vendor/tecno/LI9/proprietary/vendor/media/license.lic:$(TARGET_COPY_OUT_VENDOR)/media/license.lic
+
+# LI9 LineageOS 24 Pass 3-10 Blobs (Wi-Fi ABI shim, perfctl, wpa_supplicant rc)
+PRODUCT_COPY_FILES += \
+    vendor/tecno/LI9/proprietary/vendor/etc/init/android.hardware.wifi.supplicant-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.wifi.supplicant-service.rc \
+    vendor/tecno/LI9/proprietary/vendor/lib/libperfctl_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libperfctl_vendor.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libperfctl_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libperfctl_vendor.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libwifi-mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwifi-mtk.so
