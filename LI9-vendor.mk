@@ -1295,14 +1295,8 @@ PRODUCT_PACKAGES += \
 
 # LI9 LineageOS 24 Bring-Up & Bugfix Blobs (Phases 1-22)
 PRODUCT_COPY_FILES += \
-    vendor/tecno/LI9/proprietary/vendor/bin/chipinfo:$(TARGET_COPY_OUT_VENDOR)/bin/chipinfo \
     vendor/tecno/LI9/proprietary/vendor/bin/hw/trancamserver:$(TARGET_COPY_OUT_VENDOR)/bin/hw/trancamserver \
-    vendor/tecno/LI9/proprietary/vendor/bin/hw/wpa_supplicant:$(TARGET_COPY_OUT_VENDOR)/bin/hw/wpa_supplicant \
-    vendor/tecno/LI9/proprietary/vendor/bin/wlan_assistant:$(TARGET_COPY_OUT_VENDOR)/bin/wlan_assistant \
-    vendor/tecno/LI9/proprietary/vendor/etc/aidl/hfp/hfp_codec_capabilities.xml:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/hfp/hfp_codec_capabilities.xml \
-    vendor/tecno/LI9/proprietary/vendor/etc/aidl/le_audio/aidl_audio_set_configurations.bfbs:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_audio_set_configurations.bfbs \
     vendor/tecno/LI9/proprietary/vendor/etc/aidl/le_audio/aidl_audio_set_configurations.json:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_audio_set_configurations.json \
-    vendor/tecno/LI9/proprietary/vendor/etc/aidl/le_audio/aidl_audio_set_scenarios.bfbs:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_audio_set_scenarios.bfbs \
     vendor/tecno/LI9/proprietary/vendor/etc/aidl/le_audio/aidl_audio_set_scenarios.json:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_audio_set_scenarios.json \
     vendor/tecno/LI9/proprietary/vendor/etc/armnn_app.config:$(TARGET_COPY_OUT_VENDOR)/etc/armnn_app.config \
     vendor/tecno/LI9/proprietary/vendor/etc/audio_effects_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_effects_config.xml \
@@ -1327,14 +1321,6 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/LI9/proprietary/vendor/etc/speaker2.wav:$(TARGET_COPY_OUT_VENDOR)/etc/speaker2.wav \
     vendor/tecno/LI9/proprietary/vendor/etc/tran_avb.pubkey:$(TARGET_COPY_OUT_VENDOR)/etc/tran_avb.pubkey \
     vendor/tecno/LI9/proprietary/vendor/etc/trancam_filelock.json:$(TARGET_COPY_OUT_VENDOR)/etc/trancam_filelock.json \
-    vendor/tecno/LI9/proprietary/vendor/etc/vintf/manifest/android.hardware.audio.service-aidl.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.audio.service-aidl.xml \
-    vendor/tecno/LI9/proprietary/vendor/etc/vintf/manifest/android.hardware.security.keymint-rkp.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.security.keymint-rkp.xml \
-    vendor/tecno/LI9/proprietary/vendor/etc/vintf/manifest/android.hardware.soundtrigger3.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.soundtrigger3.xml \
-    vendor/tecno/LI9/proprietary/vendor/etc/vintf/manifest/android.hardware.wifi.supplicant.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.wifi.supplicant.xml \
-    vendor/tecno/LI9/proprietary/vendor/etc/vintf/manifest/face-default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/face-default.xml \
-    vendor/tecno/LI9/proprietary/vendor/etc/vintf/manifest/fingerprint-default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/fingerprint-default.xml \
-    vendor/tecno/LI9/proprietary/vendor/etc/vintf/manifest/gnss-default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/gnss-default.xml \
-    vendor/tecno/LI9/proprietary/vendor/etc/vintf/manifest/vendor.mediatek.hardware.audio.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/vendor.mediatek.hardware.audio.xml \
     vendor/tecno/LI9/proprietary/vendor/etc/wifi/vendor_hals/wifi_hal.xml:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/vendor_hals/wifi_hal.xml \
     vendor/tecno/LI9/proprietary/vendor/firmware/Conf_MultipleTest.ini:$(TARGET_COPY_OUT_VENDOR)/firmware/Conf_MultipleTest.ini \
     vendor/tecno/LI9/proprietary/vendor/lib/libMtkSpeechEnh.so:$(TARGET_COPY_OUT_VENDOR)/lib/libMtkSpeechEnh.so \
@@ -1346,14 +1332,10 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/LI9/proprietary/vendor/lib/libmp4enc_sa.ca7.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmp4enc_sa.ca7.so \
     vendor/tecno/LI9/proprietary/vendor/lib/libmtcloader.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmtcloader.so \
     vendor/tecno/LI9/proprietary/vendor/lib/libmtkspparser.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmtkspparser.so \
-    vendor/tecno/LI9/proprietary/vendor/lib/libpowerhalwrap_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpowerhalwrap_vendor.so \
     vendor/tecno/LI9/proprietary/vendor/lib/libspeechparser_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libspeechparser_vendor.so \
     vendor/tecno/LI9/proprietary/vendor/lib/vendor.mediatek.hardware.gpuserv-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.gpuserv-V2-ndk.so \
     vendor/tecno/LI9/proprietary/vendor/lib/vendor.mediatek.hardware.mbrain-V6-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.mbrain-V6-ndk.so \
     vendor/tecno/LI9/proprietary/vendor/lib/vendor.mediatek.hardware.mtkpower_applist-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.mtkpower_applist-V2-ndk.so \
-    vendor/tecno/LI9/proprietary/vendor/lib64/android.hardware.security.keymint-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.security.keymint-V1-ndk.so \
-    vendor/tecno/LI9/proprietary/vendor/lib64/android.hardware.wifi.common-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.wifi.common-V1-ndk.so \
-    vendor/tecno/LI9/proprietary/vendor/lib64/android.system.wifi.keystore@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.system.wifi.keystore@1.0.so \
     vendor/tecno/LI9/proprietary/vendor/lib64/gc32e1_mipi_raw_tuning.so:$(TARGET_COPY_OUT_VENDOR)/lib64/gc32e1_mipi_raw_tuning.so \
     vendor/tecno/LI9/proprietary/vendor/lib64/libMtkSpeechEnh.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libMtkSpeechEnh.so \
     vendor/tecno/LI9/proprietary/vendor/lib64/lib_iir.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib_iir.so \
@@ -1367,7 +1349,6 @@ PRODUCT_COPY_FILES += \
     vendor/tecno/LI9/proprietary/vendor/lib64/libmtcloader.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtcloader.so \
     vendor/tecno/LI9/proprietary/vendor/lib64/libmtkspparser.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkspparser.so \
     vendor/tecno/LI9/proprietary/vendor/lib64/libpowerhal.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpowerhal.so \
-    vendor/tecno/LI9/proprietary/vendor/lib64/libpowerhalwrap_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpowerhalwrap_vendor.so \
     vendor/tecno/LI9/proprietary/vendor/lib64/libspeechparser_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libspeechparser_vendor.so \
     vendor/tecno/LI9/proprietary/vendor/lib64/libthermalalgo.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libthermalalgo.so \
     vendor/tecno/LI9/proprietary/vendor/lib64/libwifi-hal_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwifi-hal_mtk.so \
@@ -1380,7 +1361,335 @@ PRODUCT_COPY_FILES += \
 
 # LI9 LineageOS 24 Pass 3-10 Blobs (Wi-Fi ABI shim, perfctl, wpa_supplicant rc)
 PRODUCT_COPY_FILES += \
-    vendor/tecno/LI9/proprietary/vendor/etc/init/android.hardware.wifi.supplicant-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.wifi.supplicant-service.rc \
-    vendor/tecno/LI9/proprietary/vendor/lib/libperfctl_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib/libperfctl_vendor.so \
-    vendor/tecno/LI9/proprietary/vendor/lib64/libperfctl_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libperfctl_vendor.so \
     vendor/tecno/LI9/proprietary/vendor/lib64/libwifi-mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwifi-mtk.so
+
+# LI9_MT6833_SYMLINKS
+PRODUCT_PACKAGES += \
+    li9_sym_lib64_mt6833_libaiselector_so \
+    li9_sym_lib64_mt6833_libdpframework_so \
+    li9_sym_lib64_mt6833_libdre_so \
+    li9_sym_lib64_mt6833_libhdrvideo_so \
+    li9_sym_lib64_mt6833_libmmagent_so \
+    li9_sym_lib64_mt6833_libmml_so \
+    li9_sym_lib64_mt6833_libmmlpqImpl_so \
+    li9_sym_lib64_mt6833_libmtk_drvb_so \
+    li9_sym_lib64_mt6833_libneuron_adapter_mgvi_so \
+    li9_sym_lib64_mt6833_libnir_neon_driver_so \
+    li9_sym_lib64_mt6833_libpq_sec_so \
+    li9_sym_lib64_mt6833_libpqparamparser_so \
+    li9_sym_lib_mt6833_libaiselector_so \
+    li9_sym_lib_mt6833_libdpframework_so \
+    li9_sym_lib_mt6833_libdre_so \
+    li9_sym_lib_mt6833_libhdrvideo_so \
+    li9_sym_lib_mt6833_libmml_so \
+    li9_sym_lib_mt6833_libmtk_drvb_so \
+    li9_sym_lib_mt6833_libneuron_adapter_mgvi_so \
+    li9_sym_lib_mt6833_libnir_neon_driver_so \
+    li9_sym_lib_mt6833_libpq_sec_so \
+    li9_sym_lib_mt6833_libpqparamparser_so
+
+# LI9_VERIFIED_FIXES
+PRODUCT_COPY_FILES += \
+    vendor/tecno/LI9/proprietary/vendor/bin/hw/android.hardware.sensors-service.multihal.li9:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.sensors-service.multihal.li9 \
+    vendor/tecno/LI9/proprietary/vendor/etc/init/android.hardware.sensors-service-multihal.li9.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.sensors-service-multihal.li9.rc \
+    vendor/tecno/LI9/proprietary/vendor/bin/hw/android.hardware.thermal-service.mediatek.li9:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.thermal-service.mediatek.li9 \
+    vendor/tecno/LI9/proprietary/vendor/etc/init/android.hardware.thermal-service.mediatek.li9.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.thermal-service.mediatek.li9.rc \
+    vendor/tecno/LI9/proprietary/vendor/bin/hw/vendor.mediatek.hardware.mtkpower-service.mediatek:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.mediatek.hardware.mtkpower-service.mediatek \
+    vendor/tecno/LI9/proprietary/vendor/etc/a2dp_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/a2dp_audio_policy_configuration.xml \
+    vendor/tecno/LI9/proprietary/vendor/etc/a2dp_in_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/a2dp_in_audio_policy_configuration.xml \
+    vendor/tecno/LI9/proprietary/vendor/etc/audio_framework_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_framework_configuration.xml \
+    vendor/tecno/LI9/proprietary/vendor/etc/audio_policy.conf:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy.conf \
+    vendor/tecno/LI9/proprietary/vendor/etc/audio_policy_configuration_a2dp_offload_disabled.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy_configuration_a2dp_offload_disabled.xml \
+    vendor/tecno/LI9/proprietary/vendor/etc/init/vendor.mediatek.hardware.mtkpower-service.mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.mtkpower-service.mediatek.rc \
+    vendor/tecno/LI9/proprietary/vendor/etc/le_audio_codec_capabilities.xml:$(TARGET_COPY_OUT_VENDOR)/etc/le_audio_codec_capabilities.xml \
+    vendor/tecno/LI9/proprietary/vendor/etc/permissions/android.hardware.microphone.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.microphone.xml \
+    vendor/tecno/LI9/proprietary/vendor/etc/permissions/com.nxp.nfc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/com.nxp.nfc.xml \
+    vendor/tecno/LI9/proprietary/vendor/firmware/mt6631_fm_v1_coeff.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mt6631_fm_v1_coeff.bin \
+    vendor/tecno/LI9/proprietary/vendor/firmware/mt6631_fm_v1_patch.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mt6631_fm_v1_patch.bin \
+    vendor/tecno/LI9/proprietary/vendor/firmware/mt6635_fm_v1_coeff.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mt6635_fm_v1_coeff.bin \
+    vendor/tecno/LI9/proprietary/vendor/firmware/mt6635_fm_v1_patch.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mt6635_fm_v1_patch.bin \
+    vendor/tecno/LI9/proprietary/vendor/firmware/remoteproc_scp:$(TARGET_COPY_OUT_VENDOR)/firmware/remoteproc_scp \
+    vendor/tecno/LI9/proprietary/vendor/firmware/soc2_2_ram_bt_1_1_hdr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/soc2_2_ram_bt_1_1_hdr.bin \
+    vendor/tecno/LI9/proprietary/vendor/firmware/soc2_2_ram_bt_1a_1_hdr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/soc2_2_ram_bt_1a_1_hdr.bin \
+    vendor/tecno/LI9/proprietary/vendor/firmware/soc2_2_ram_mcu_1_1_hdr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/soc2_2_ram_mcu_1_1_hdr.bin \
+    vendor/tecno/LI9/proprietary/vendor/firmware/soc2_2_ram_mcu_1a_1_hdr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/soc2_2_ram_mcu_1a_1_hdr.bin \
+    vendor/tecno/LI9/proprietary/vendor/firmware/soc2_2_ram_wifi_1_1_hdr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/soc2_2_ram_wifi_1_1_hdr.bin \
+    vendor/tecno/LI9/proprietary/vendor/firmware/soc2_2_ram_wifi_1a_1_hdr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/soc2_2_ram_wifi_1a_1_hdr.bin \
+    vendor/tecno/LI9/proprietary/vendor/firmware/wifi.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi.cfg \
+    vendor/tecno/LI9/proprietary/vendor/lib/libCamera_gc32e1mipiraw_Video_1080P_30fps.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_gc32e1mipiraw_Video_1080P_30fps.so \
+    vendor/tecno/LI9/proprietary/vendor/lib/libCamera_gc32e1mipiraw_Video_1080P_60fps.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_gc32e1mipiraw_Video_1080P_60fps.so \
+    vendor/tecno/LI9/proprietary/vendor/lib/libCamera_pblcgc32e1mipiraw_Video_1080P_30fps.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_pblcgc32e1mipiraw_Video_1080P_30fps.so \
+    vendor/tecno/LI9/proprietary/vendor/lib/libCamera_pblcgc32e1mipiraw_Video_1080P_60fps.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_pblcgc32e1mipiraw_Video_1080P_60fps.so \
+    vendor/tecno/LI9/proprietary/vendor/lib/libCamera_pblcs5khm2spmipiraw_Video_1080P_30fps.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_pblcs5khm2spmipiraw_Video_1080P_30fps.so \
+    vendor/tecno/LI9/proprietary/vendor/lib/libCamera_pblcs5khm2spmipiraw_Video_1080P_60fps.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_pblcs5khm2spmipiraw_Video_1080P_60fps.so \
+    vendor/tecno/LI9/proprietary/vendor/lib/libCamera_s5khm2spmipiraw_Video_1080P_30fps.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5khm2spmipiraw_Video_1080P_30fps.so \
+    vendor/tecno/LI9/proprietary/vendor/lib/libCamera_s5khm2spmipiraw_Video_1080P_60fps.so:$(TARGET_COPY_OUT_VENDOR)/lib/libCamera_s5khm2spmipiraw_Video_1080P_60fps.so \
+    vendor/tecno/LI9/proprietary/vendor/lib/libcamera_metadata.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcamera_metadata.so \
+    vendor/tecno/LI9/proprietary/vendor/lib/libcustom_nvram.so:$(TARGET_COPY_OUT_VENDOR)/lib/libcustom_nvram.so \
+    vendor/tecno/LI9/proprietary/vendor/lib/libmtkrillog.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmtkrillog.so \
+    vendor/tecno/LI9/proprietary/vendor/lib/libwifinvramdata.so:$(TARGET_COPY_OUT_VENDOR)/lib/libwifinvramdata.so \
+    vendor/tecno/LI9/proprietary/vendor/lib/vendor.mediatek.hardware.nvram-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.mediatek.hardware.nvram-V1-ndk.so \
+    vendor/tecno/LI9/proprietary/vendor/lib/vendor.transsion.hardware.trancam.trancamserver-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.transsion.hardware.trancam.trancamserver-V1-ndk.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/android.hardware.power-service-mediatek.so:$(TARGET_COPY_OUT_VENDOR)/lib64/android.hardware.power-service-mediatek.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_3rd_Capture_FD.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_3rd_Capture_FD.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_3rd_Preview_FD.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_3rd_Preview_FD.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_ARshot.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_ARshot.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_Beauty_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_Beauty_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_Beauty_Capture_zoom.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_Beauty_Capture_zoom.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_Bokeh_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_Bokeh_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_Bokeh_Capture_zoom.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_Bokeh_Capture_zoom.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_Capture_Zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_Capture_Zoom1.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_Default_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_Default_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_Default_Video.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_Default_Video.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_Dual_Video.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_Dual_Video.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_FilmVideo.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_FilmVideo.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_Flash_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_Flash_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_HDR_MINUS_EV.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_HDR_MINUS_EV.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_LLHDR_0EV.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_LLHDR_0EV.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_MT_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_MT_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_MT_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_MT_Preview.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_NHDR_0EV.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_NHDR_0EV.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_Panorama.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_Panorama.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_Preview_Zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_Preview_Zoom1.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_Raw_hdr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_Raw_hdr.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_Remosaic_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_Remosaic_zoom1.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_Scene_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_Scene_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_Scene_Capture_4cell.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_Scene_Capture_4cell.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_Scene_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_Scene_Preview.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_Scene_Preview_full.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_Scene_Preview_full.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_ShortVideo.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_ShortVideo.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_SlimVideo_120Fps.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_SlimVideo_120Fps.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_SlimVideo_240Fps.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_SlimVideo_240Fps.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_SuperFlash_Auto_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_SuperFlash_Auto_Preview.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_SuperFlash_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_SuperFlash_Preview.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_SuperFlash_Screen_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_SuperFlash_Screen_Preview.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_SuperNight.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_SuperNight.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_SuperNight_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_SuperNight_Preview.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_Super_Flash.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_Super_Flash.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_Super_Flash_Auto.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_Super_Flash_Auto.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_Super_Flash_Screen.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_Super_Flash_Screen.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_TikTok_Lite_EISvideo.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_TikTok_Lite_EISvideo.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_TikTok_Lite_video.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_TikTok_Lite_video.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_TimeLapse_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_TimeLapse_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_TimeLapse_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_TimeLapse_Preview.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_Video_1080P_30fps.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_Video_1080P_30fps.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_Video_1080P_60fps.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_Video_1080P_60fps.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_Video_2k.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_Video_2k.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_Video_720P.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_Video_720P.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_Video_EIS.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_Video_EIS.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_Video_EIS_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_Video_EIS_zoom1.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_Video_Makeup_1080P.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_Video_Makeup_1080P.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_Video_Makeup_720P.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_Video_Makeup_720P.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_gc32e1mipiraw_Video_Zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_gc32e1mipiraw_Video_Zoom1.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_3rd_Capture_FD.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_3rd_Capture_FD.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_3rd_Preview_FD.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_3rd_Preview_FD.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_ARshot.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_ARshot.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_Beauty_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_Beauty_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_Beauty_Capture_zoom.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_Beauty_Capture_zoom.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_Bokeh_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_Bokeh_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_Bokeh_Capture_zoom.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_Bokeh_Capture_zoom.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_Capture_Zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_Capture_Zoom1.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_Default_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_Default_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_Default_Video.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_Default_Video.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_Dual_Video.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_Dual_Video.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_FilmVideo.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_FilmVideo.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_Flash_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_Flash_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_HDR_MINUS_EV.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_HDR_MINUS_EV.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_LLHDR_0EV.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_LLHDR_0EV.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_MT_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_MT_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_MT_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_MT_Preview.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_NHDR_0EV.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_NHDR_0EV.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_Panorama.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_Panorama.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_Preview_Zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_Preview_Zoom1.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_Remosaic_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_Remosaic_zoom1.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_Scene_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_Scene_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_Scene_Capture_4cell.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_Scene_Capture_4cell.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_Scene_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_Scene_Preview.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_Scene_Preview_full.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_Scene_Preview_full.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_ShortVideo.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_ShortVideo.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_SlimVideo_120Fps.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_SlimVideo_120Fps.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_SlimVideo_240Fps.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_SlimVideo_240Fps.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_SuperFlash_Auto_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_SuperFlash_Auto_Preview.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_SuperFlash_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_SuperFlash_Preview.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_SuperFlash_Screen_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_SuperFlash_Screen_Preview.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_SuperNight.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_SuperNight.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_SuperNight_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_SuperNight_Preview.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_Super_Flash.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_Super_Flash.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_Super_Flash_Auto.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_Super_Flash_Auto.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_Super_Flash_Screen.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_Super_Flash_Screen.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_TimeLapse_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_TimeLapse_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_TimeLapse_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_TimeLapse_Preview.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_Video_1080P_30fps.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_Video_1080P_30fps.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_Video_1080P_60fps.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_Video_1080P_60fps.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_Video_2k.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_Video_2k.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_Video_720P.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_Video_720P.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_Video_EIS.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_Video_EIS.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_Video_Makeup_1080P.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_Video_Makeup_1080P.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_Video_Makeup_720P.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_Video_Makeup_720P.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcgc32e1mipiraw_Video_Zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcgc32e1mipiraw_Video_Zoom1.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_360VideoHDR_720P_1080P.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_360VideoHDR_720P_1080P.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_3rd_Capture_FD.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_3rd_Capture_FD.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_3rd_Preview_FD.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_3rd_Preview_FD.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_AI_SHUTTER.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_AI_SHUTTER.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Capture_Zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Capture_Zoom1.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Capture_Zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Capture_Zoom2.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Default_Video.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Default_Video.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Documents_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Documents_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_FilmVideo.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_FilmVideo.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Flash_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Flash_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Flash_Capture_3rd.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Flash_Capture_3rd.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Flash_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Flash_Preview.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Flash_Preview_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Flash_Preview_zoom1.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Flash_Preview_zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Flash_Preview_zoom2.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_HDR_MINUS_EV.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_HDR_MINUS_EV.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_LLHDR_0EV.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_LLHDR_0EV.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_MT_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_MT_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_MT_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_MT_Preview.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_MagicSky.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_MagicSky.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_NHDR_0EV.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_NHDR_0EV.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Panorama.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Panorama.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Portrait_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Portrait_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Portrait_Capture_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Portrait_Capture_zoom1.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Portrait_Capture_zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Portrait_Capture_zoom2.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Portrait_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Portrait_Preview.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Preview_Zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Preview_Zoom1.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Preview_Zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Preview_Zoom2.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Pro_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Pro_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Pro_Capture_zoom.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Pro_Capture_zoom.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Pro_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Pro_preview.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Pro_preview_zoom.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Pro_preview_zoom.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Remosaic_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Remosaic_zoom1.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Remosaic_zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Remosaic_zoom2.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Resolution.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Resolution.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Resolution_MF.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Resolution_MF.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Resolution_MF_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Resolution_MF_zoom1.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Resolution_MF_zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Resolution_MF_zoom2.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Resolution_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Resolution_Preview.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Resolution_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Resolution_zoom1.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Resolution_zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Resolution_zoom2.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Scene_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Scene_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Scene_Capture_4cell.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Scene_Capture_4cell.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Scene_Capture_Face.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Scene_Capture_Face.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Scene_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Scene_Preview.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_ShortVideo.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_ShortVideo.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_SlimVideo_120Fps.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_SlimVideo_120Fps.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_SlimVideo_240Fps.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_SlimVideo_240Fps.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_SuperNight_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_SuperNight_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_SuperNight_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_SuperNight_Preview.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Super_Flash.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Super_Flash.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Super_Flash_Auto.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Super_Flash_Auto.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Super_Flash_Screen.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Super_Flash_Screen.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_TimeLapse.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_TimeLapse.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Torch_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Torch_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Tripod.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Tripod.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Video_1080P_30fps.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Video_1080P_30fps.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Video_1080P_60fps.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Video_1080P_60fps.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Video_2k.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Video_2k.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Video_720P.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Video_720P.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Video_EIS.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Video_EIS.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Video_EIS_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Video_EIS_zoom1.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Video_EIS_zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Video_EIS_zoom2.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Video_Makeup_1080P.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Video_Makeup_1080P.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Video_Makeup_720P.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Video_Makeup_720P.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Video_Zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Video_Zoom1.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_pblcs5khm2spmipiraw_Video_Zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_pblcs5khm2spmipiraw_Video_Zoom2.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_360VideoHDR_720P_1080P.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_360VideoHDR_720P_1080P.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_3rd_Capture_FD.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_3rd_Capture_FD.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_3rd_Preview_FD.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_3rd_Preview_FD.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_AI_SHUTTER.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_AI_SHUTTER.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_B612_Capture_FD.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_B612_Capture_FD.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_B612_Preview_FD.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_B612_Preview_FD.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Capture_Zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Capture_Zoom1.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Capture_Zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Capture_Zoom2.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Default_Video.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Default_Video.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Documents_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Documents_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_DualVideo.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_DualVideo.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_FilmVideo.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_FilmVideo.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Flash_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Flash_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Flash_Capture_3rd.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Flash_Capture_3rd.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Flash_Capture_B612.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Flash_Capture_B612.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Flash_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Flash_Preview.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Flash_Preview_3rd.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Flash_Preview_3rd.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Flash_Preview_B612.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Flash_Preview_B612.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Flash_Preview_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Flash_Preview_zoom1.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Flash_Preview_zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Flash_Preview_zoom2.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_HDR_MINUS_EV.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_HDR_MINUS_EV.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_LLHDR_0EV.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_LLHDR_0EV.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_MT_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_MT_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_MT_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_MT_Preview.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_MagicSky.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_MagicSky.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_NHDR_0EV.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_NHDR_0EV.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Panorama.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Panorama.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Portrait_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Portrait_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Portrait_Capture_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Portrait_Capture_zoom1.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Portrait_Capture_zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Portrait_Capture_zoom2.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Portrait_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Portrait_Preview.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Preview_Zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Preview_Zoom1.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Preview_Zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Preview_Zoom2.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Pro_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Pro_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Pro_Capture_zoom.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Pro_Capture_zoom.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Pro_preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Pro_preview.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Pro_preview_zoom.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Pro_preview_zoom.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Raw_HDR.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Raw_HDR.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Remosaic_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Remosaic_zoom1.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Remosaic_zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Remosaic_zoom2.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Resolution.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Resolution.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Resolution_MF.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Resolution_MF.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Resolution_MF_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Resolution_MF_zoom1.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Resolution_MF_zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Resolution_MF_zoom2.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Resolution_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Resolution_Preview.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Resolution_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Resolution_zoom1.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Resolution_zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Resolution_zoom2.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Scene_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Scene_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Scene_Capture_4cell.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Scene_Capture_4cell.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Scene_Capture_Face.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Scene_Capture_Face.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Scene_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Scene_Preview.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_ShortVideo.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_ShortVideo.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_SlimVideo_120Fps.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_SlimVideo_120Fps.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_SlimVideo_240Fps.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_SlimVideo_240Fps.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_SuperNight_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_SuperNight_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_SuperNight_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_SuperNight_Preview.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Super_Flash.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Super_Flash.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Super_Flash_Auto.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Super_Flash_Auto.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Super_Flash_Screen.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Super_Flash_Screen.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_TimeLapse.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_TimeLapse.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Torch_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Torch_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Tripod.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Tripod.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Video_1080P_30fps.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Video_1080P_30fps.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Video_1080P_60fps.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Video_1080P_60fps.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Video_2k.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Video_2k.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Video_720P.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Video_720P.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Video_EIS.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Video_EIS.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Video_EIS_zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Video_EIS_zoom1.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Video_EIS_zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Video_EIS_zoom2.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Video_Makeup_1080P.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Video_Makeup_1080P.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Video_Makeup_720P.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Video_Makeup_720P.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Video_Zoom1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Video_Zoom1.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_Video_Zoom2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_Video_Zoom2.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_isz_mfnr_3x_Capture.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_isz_mfnr_3x_Capture.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libCamera_s5khm2spmipiraw_isz_zoom_3x_Preview.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libCamera_s5khm2spmipiraw_isz_zoom_3x_Preview.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/lib_power_applist.so:$(TARGET_COPY_OUT_VENDOR)/lib64/lib_power_applist.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libcamera_metadata.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcamera_metadata.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libgwsdv2-ril.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libgwsdv2-ril.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libmtk-fusion-ril-prop-vsim.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtk-fusion-ril-prop-vsim.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libmtkcam_modulefactory_aaa.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_modulefactory_aaa.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libmtkcam_modulefactory_custom.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_modulefactory_custom.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libmtkcam_modulefactory_drv.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_modulefactory_drv.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libmtkcam_modulefactory_utils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkcam_modulefactory_utils.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libmtkmipc-ril.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmtkmipc-ril.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libpn560_fw.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpn560_fw.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libpower_timer.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpower_timer.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/librgbwlightsensor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/librgbwlightsensor.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libviamipc-ril.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libviamipc-ril.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libwifical.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwifical.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libwifinvram.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwifinvram.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/libwifinvramdata.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwifinvramdata.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/vendor.transsion.hardware.wifi.hostapd-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.transsion.hardware.wifi.hostapd-V1-ndk.so \
+    vendor/tecno/LI9/proprietary/vendor/lib64/vendor.transsion.hardware.wifi.tranSupplicant-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.transsion.hardware.wifi.tranSupplicant-V1-ndk.so
+
+PRODUCT_PACKAGES += \
+    li9_power_app_cfg
+
+PRODUCT_PACKAGES += \
+    libaudioutils_mtk \
+    libmnl_mtk

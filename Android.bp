@@ -9201,7 +9201,7 @@ cc_prebuilt_library_shared {
                 "android.media.audio.common.types-V3-ndk",
                 "libalsautilsv2",
                 "libaudioaidlcommon",
-                "libaudioutils",
+                "libaudioutils_mtk",
                 "libbase",
                 "libbinder_ndk",
                 "libcutils",
@@ -23579,7 +23579,7 @@ cc_prebuilt_binary {
                 "proprietary/vendor/bin/mnld",
             ],
             shared_libs: [
-                "libmnl",
+                "libmnl_mtk",
                 "libcurl",
                 "libcutils",
                 "libnvram",
@@ -24090,4 +24090,204 @@ cc_prebuilt_binary {
     },
     prefer: true,
     system_ext_specific: true,
+}
+
+// LI9_AUTO_PREBUILT_SYMLINKS
+
+install_symlink {
+    name: "li9_sym_lib64_mt6833_libaiselector_so",
+    vendor: true,
+    installed_location: "lib64/libaiselector.so",
+    symlink_target: "mt6833/libaiselector.so",
+}
+
+install_symlink {
+    name: "li9_sym_lib64_mt6833_libdpframework_so",
+    vendor: true,
+    installed_location: "lib64/libdpframework.so",
+    symlink_target: "mt6833/libdpframework.so",
+}
+
+install_symlink {
+    name: "li9_sym_lib64_mt6833_libdre_so",
+    vendor: true,
+    installed_location: "lib64/libdre.so",
+    symlink_target: "mt6833/libdre.so",
+}
+
+install_symlink {
+    name: "li9_sym_lib64_mt6833_libhdrvideo_so",
+    vendor: true,
+    installed_location: "lib64/libhdrvideo.so",
+    symlink_target: "mt6833/libhdrvideo.so",
+}
+
+install_symlink {
+    name: "li9_sym_lib64_mt6833_libmmagent_so",
+    vendor: true,
+    installed_location: "lib64/libmmagent.so",
+    symlink_target: "mt6833/libmmagent.so",
+}
+
+install_symlink {
+    name: "li9_sym_lib64_mt6833_libmml_so",
+    vendor: true,
+    installed_location: "lib64/libmml.so",
+    symlink_target: "mt6833/libmml.so",
+}
+
+install_symlink {
+    name: "li9_sym_lib64_mt6833_libmmlpqImpl_so",
+    vendor: true,
+    installed_location: "lib64/libmmlpqImpl.so",
+    symlink_target: "mt6833/libmmlpqImpl.so",
+}
+
+install_symlink {
+    name: "li9_sym_lib64_mt6833_libmtk_drvb_so",
+    vendor: true,
+    installed_location: "lib64/libmtk_drvb.so",
+    symlink_target: "mt6833/libmtk_drvb.so",
+}
+
+install_symlink {
+    name: "li9_sym_lib64_mt6833_libneuron_adapter_mgvi_so",
+    vendor: true,
+    installed_location: "lib64/libneuron_adapter_mgvi.so",
+    symlink_target: "mt6833/libneuron_adapter_mgvi.so",
+}
+
+install_symlink {
+    name: "li9_sym_lib64_mt6833_libnir_neon_driver_so",
+    vendor: true,
+    installed_location: "lib64/libnir_neon_driver.so",
+    symlink_target: "mt6833/libnir_neon_driver.so",
+}
+
+install_symlink {
+    name: "li9_sym_lib64_mt6833_libpq_sec_so",
+    vendor: true,
+    installed_location: "lib64/libpq_sec.so",
+    symlink_target: "mt6833/libpq_sec.so",
+}
+
+install_symlink {
+    name: "li9_sym_lib64_mt6833_libpqparamparser_so",
+    vendor: true,
+    installed_location: "lib64/libpqparamparser.so",
+    symlink_target: "mt6833/libpqparamparser.so",
+}
+
+install_symlink {
+    name: "li9_sym_lib_mt6833_libaiselector_so",
+    vendor: true,
+    installed_location: "lib/libaiselector.so",
+    symlink_target: "mt6833/libaiselector.so",
+}
+
+install_symlink {
+    name: "li9_sym_lib_mt6833_libdpframework_so",
+    vendor: true,
+    installed_location: "lib/libdpframework.so",
+    symlink_target: "mt6833/libdpframework.so",
+}
+
+install_symlink {
+    name: "li9_sym_lib_mt6833_libdre_so",
+    vendor: true,
+    installed_location: "lib/libdre.so",
+    symlink_target: "mt6833/libdre.so",
+}
+
+install_symlink {
+    name: "li9_sym_lib_mt6833_libhdrvideo_so",
+    vendor: true,
+    installed_location: "lib/libhdrvideo.so",
+    symlink_target: "mt6833/libhdrvideo.so",
+}
+
+install_symlink {
+    name: "li9_sym_lib_mt6833_libmml_so",
+    vendor: true,
+    installed_location: "lib/libmml.so",
+    symlink_target: "mt6833/libmml.so",
+}
+
+install_symlink {
+    name: "li9_sym_lib_mt6833_libmtk_drvb_so",
+    vendor: true,
+    installed_location: "lib/libmtk_drvb.so",
+    symlink_target: "mt6833/libmtk_drvb.so",
+}
+
+install_symlink {
+    name: "li9_sym_lib_mt6833_libneuron_adapter_mgvi_so",
+    vendor: true,
+    installed_location: "lib/libneuron_adapter_mgvi.so",
+    symlink_target: "mt6833/libneuron_adapter_mgvi.so",
+}
+
+install_symlink {
+    name: "li9_sym_lib_mt6833_libnir_neon_driver_so",
+    vendor: true,
+    installed_location: "lib/libnir_neon_driver.so",
+    symlink_target: "mt6833/libnir_neon_driver.so",
+}
+
+install_symlink {
+    name: "li9_sym_lib_mt6833_libpq_sec_so",
+    vendor: true,
+    installed_location: "lib/libpq_sec.so",
+    symlink_target: "mt6833/libpq_sec.so",
+}
+
+install_symlink {
+    name: "li9_sym_lib_mt6833_libpqparamparser_so",
+    vendor: true,
+    installed_location: "lib/libpqparamparser.so",
+    symlink_target: "mt6833/libpqparamparser.so",
+}
+
+prebuilt_etc {
+    name: "li9_power_app_cfg",
+    filename: "power_app_cfg.xml",
+    src: "proprietary/vendor/etc/power_app_cfg.xml",
+    vendor: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libaudioutils_mtk",
+    owner: "tecno",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    target: {
+        android_arm64: {
+            srcs: ["proprietary/vendor/lib64/libaudioutils_mtk.so"],
+        },
+        android_arm: {
+            srcs: ["proprietary/vendor/lib/libaudioutils_mtk.so"],
+        },
+    },
+    compile_multilib: "both",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libmnl_mtk",
+    owner: "tecno",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    target: {
+        android_arm64: {
+            srcs: ["proprietary/vendor/lib64/libmnl_mtk.so"],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
 }

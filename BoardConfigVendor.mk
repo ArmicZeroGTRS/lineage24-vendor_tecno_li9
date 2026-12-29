@@ -3,15 +3,7 @@
 #
 
 AB_OTA_PARTITIONS += \
-    dpm \
-    gz \
-    lk \
-    logo \
-    mcupm \
-    md1img \
-    pi_img \
-    scp \
-    spmfw \
-    sspm \
-    tee \
-    tkv
+    logo
+
+# Disabled conflicting firmware partitions:
+#     dpm gz lk mcupm md1img pi_img scp spmfw sspm tee tkv
