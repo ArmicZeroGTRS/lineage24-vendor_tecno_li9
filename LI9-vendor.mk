@@ -1693,3 +1693,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     libaudioutils_mtk \
     libmnl_mtk
+
+# LI9 Boot/Biometric/NFC/MTK Power HAL fixes (from repaired_images parity audit)
+PRODUCT_PACKAGES += \
+    li9_chipinfo \
+    li9_sym_lib64_mtkpower_aidl_impl \
+    libperfctl_vendor \
+    libpowerhalwrap_vendor
